@@ -22,6 +22,6 @@ Welcome to the profiling wiki!
 
 * [Running Intel Vtune](https://github.com/cms-cmpwg/profiling/wiki/Running-Intel-Vtune)
 
-* [Running the Intel Advisor](https://github.com/cms-cmpwg/profiling/wiki/Running-the-Intel-Advisor)
+* [Running Intel Advisor from the command line](https://github.com/cms-cmpwg/profiling/wiki/Running-the-Intel-Advisor-from-the-command-line)
 
 * [https://github.com/cms-cmpwg/profiling/wiki/The-Intel-Advisor-GUI](https://github.com/cms-cmpwg/profiling/wiki/The-Intel-Advisor-GUI)
